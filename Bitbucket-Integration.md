@@ -9,8 +9,6 @@ Make sure you set the following permissions as required:
     - Read
 - Repositories
     - Read
-    - Write
-    - Admin
 - Webhooks
     - Read and write
 
